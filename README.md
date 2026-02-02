@@ -1,4 +1,4 @@
-# Mini E-Commerce Website (Vanilla JS)
+# Mini E-Commerce Website 
 
 A fully functional mini e-commerce website built using **HTML, CSS, and JavaScript** without any frameworks.
 
